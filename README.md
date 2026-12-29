@@ -4,7 +4,7 @@
 
 A browser game for practicing adding and taking away with numbers 1 to 10, set in an old-fashioned mom-and-pop donut shop. Izzy is the baker.
 
-Its neighbor is [Izzy's Ice Cream Shop](https://brianpitre.github.io/izzys-ice-cream-shop/), and they share a street at [Izzy's Games](https://brianpitre.github.io/izzys-games/).
+Its neighbor is [Izzy's Ice Cream Shop](https://brianpitre.github.io/izzys-ice-cream-shop/), and they share a street at [Izzy's Games](https://brianpitre.github.io/games/).
 
 It plays on a computer, a tablet or a phone, with a mouse or a finger. There is nothing to install.
 
